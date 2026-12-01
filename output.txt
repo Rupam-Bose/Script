@@ -1,0 +1,6 @@
+6 2 8 2 16 65
+9
+1 0 1 1
+if else statement is detected
+for loop is detected
+do_while loop is detected

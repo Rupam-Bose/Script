@@ -1,0 +1,41 @@
+
+start() {
+    int x is 4..
+    int y is 2..
+    s_decimal f is 3.5..
+    d_decimal d is 12.5..
+    char c is 'A'..
+    bin_flag p is tr..
+    bin_flag q is fl..
+
+    int s is x ++ y..
+    int m is x -- y..
+    int k is x ** y..
+    int r is x // y..
+    d_decimal z is d ++ f..
+## this is Commands
+    show(s, m, k, r, z, c)..
+    s is 9..
+    show(s)..
+
+    ## Relational operators (1 = tr, 0 = fl)
+    show(x GT y, x LE y, x EQ 4, x NEQ y)..
+
+    ## Conditional statement (detection only, no nesting, body not executed)
+    In_case (x LT 3) {
+        show(100)..
+    } In_another_case (x EQ 4) {
+        show(200)..
+    } otherwise {
+        show(300)..
+    }
+
+    ## Loop detection (detection only, body not executed)
+    f_loop(int i is 0; i LT 5; i is i ++ 1) {
+        show(999)..
+    }
+
+    perform {
+        show(888)..
+    } when (x GT 0)
+}
